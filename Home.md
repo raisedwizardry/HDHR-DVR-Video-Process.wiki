@@ -1,1 +1,3 @@
-Welcome to the HDHR-DVR-Video-Process wiki!
+I created this application shortly after I gained access to the linux version of [HDHR DVR](https://www.kickstarter.com/projects/1275320038/hdhomerun-dvr-the-dvr-re-imagined/updates) record engine in January 2016. I started with notranscom and added more and more features. Previously to this I had been using WMC as a solution and had a simple shell script to accomplish these tasks. Python made it easier to do things than shell.
+
+I don't foresee myself doing much more development with these scripts but I wanted to preserve the code here. the docs are outdated and I am going to find a cleaned up structure for the application and upload it.
